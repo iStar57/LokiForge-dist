@@ -9,6 +9,16 @@
       "packageVersion": 1,
       "packageUrl": "https://github.com/iStar57/LokiForge-dist/releases/download/abiotic-factor-v1/abiotic-factor.zip",
       "sizeBytes": 69449550
+    },
+    {
+      "slug": "bioshock",
+      "steamAppId": "7670",
+      "name": "BioShock",
+      "loader": "standalone",
+      "verifiedBuildId": null,
+      "packageVersion": 1,
+      "packageUrl": "https://github.com/iStar57/LokiForge-dist/releases/download/bioshock-v1/bioshock.zip",
+      "sizeBytes": 3431
     }
   ]
 }
