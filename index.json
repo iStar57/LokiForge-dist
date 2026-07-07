@@ -1,0 +1,14 @@
+{
+  "games": [
+    {
+      "slug": "abiotic-factor",
+      "steamAppId": "427410",
+      "name": "Abiotic Factor",
+      "loader": "ue4ss",
+      "verifiedBuildId": "23174881",
+      "packageVersion": 1,
+      "packageUrl": "https://github.com/iStar57/LokiForge-dist/releases/download/abiotic-factor-v1/abiotic-factor.zip",
+      "sizeBytes": 69449550
+    }
+  ]
+}
